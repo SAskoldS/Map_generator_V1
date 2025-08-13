@@ -3,6 +3,7 @@ import random
 from noise import pnoise2
 import heapq
 
+
 def generate_heightmap(width=1000, height=1000, scale=100.0, octaves=6, persistence=0.5, lacunarity=2.0, seed=None):
     if seed is None:
         seed = random.randint(0, 100000)
