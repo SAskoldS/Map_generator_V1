@@ -1,24 +1,17 @@
-Map Generator — прототип генератора средневековой 2D-карты
+Map Generator — prototype of a medieval 2D map generator
 
-Требования
-----------
+Requirements
 Python 3.8+
 
-Установка зависимостей:
-    pip install -r requirements.txt
+Install dependencies: pip install -r requirements.txt
 
-Файлы
------
-- main.py        — UI (tkinter) для генерации/сохранения карты
-- generator.py   — логика генерации: рельеф (Perlin), биомы, реки, дороги, города, экспорт JSON
-- visualizer.py  — отрисовка карты (matplotlib + hillshade), генерирует превью для UI
-
-Запуск
------
+Files
+main.py — UI (tkinter) for map generation and saving
+generator.py — generation logic: terrain (Perlin), biomes, rivers, roads, cities, JSON export
+visualizer.py — map rendering (matplotlib + hillshade), generates preview for UI
+Run
 python main.py
 
-Рекомендации
------------
-- Для быстрой генерации используйте размеры 150–300.
-- Увеличение размеров (например 600+) сильно увеличит время генерации и памяти.
-- В UI можно менять seed, чтобы получить разные карты.
+Recommendations
+For fast generation, use sizes between 150 and 300.
+Increasing the size (e.g., 600+) will significantly increase generation time and memory usage.
